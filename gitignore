@@ -1,0 +1,20 @@
+# Executable
+cargo_simulator
+*.exe
+*.out
+
+# Objects
+*.o
+*.obj
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+*~
+
+# OS
+.DS_Store
+Thumbs.db
